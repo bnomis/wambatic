@@ -24,7 +24,7 @@ jobs:
         with:
           submodules: false
       # astral-sh/setup-uv v10.3.3
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - run: uv sync --locked --group docs
       - run: uv run mkdocs build --strict
 
@@ -40,7 +40,7 @@ jobs:
         with:
           submodules: false
       # astral-sh/setup-uv v10.3.3
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - run: uv sync --locked --group docs
       - name: Build and deploy to gh-pages
         run: |
